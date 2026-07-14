@@ -7,4 +7,4 @@ Osman
 
 Hugo Barillas - https://docs.google.com/document/d/1I5JAPBB5fEopAPb7ajqj6hDdyHffG8Q6t-TJ0kKRhpM/edit?usp=sharing
 
-Luis palacios
+Luis Palacios - [Luis Palacios/Luis_palacios_segunda_parte.pdf](Luis%20Palacios/Luis_palacios_segunda_parte.pdf)
